@@ -52,8 +52,8 @@ Ships in three forms:
 ## Getting started
 
 ```powershell
-git clone https://github.com/<your-org>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/rauppe31/fslogix-sidder.git
+cd fslogix-sidder
 ```
 
 If scripts are blocked by execution policy, run them for the current process only:
